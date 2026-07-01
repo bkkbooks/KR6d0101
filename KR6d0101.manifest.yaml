@@ -1,0 +1,92 @@
+canonical_identifier: bkk:krp/KR6d0101/v1
+canonical_location: https://kanripo.org/bkk/KR6d0101/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法華經疏
+  identifiers:
+    alt_id:
+    - T85n2749
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2749.xml
+    old_id: T85n2749
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0101_000.yaml, hash: 'sha256:e09df4b37a585cf6c790fdb01e1ac3be1235e5ce73ccc65a9a5a461392916d93'}
+  - {seq: 1, filename: KR6d0101_001.yaml, hash: 'sha256:ad4c3ae74e07815f0a29511d0077b05fb1c657728be02b16157ef1893bc9159a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0101_001.markers.yaml, hash: 'sha256:0105d1d3a4066d111051b0946b6e0b8640085413c34868dd1666bbcae14bb57b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12847
+  label: 法華經疏
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 1-16 （缺）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-2
+    span:
+    - body
+    - 2608
+    - 2608
+  label: 17 分別功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-3
+    span:
+    - body
+    - 5126
+    - 5126
+  label: 18 隨喜功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-4
+    span:
+    - body
+    - 8564
+    - 8564
+  label: 19 法師功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-5
+    span:
+    - body
+    - 12116
+    - 12116
+  label: 20 常不輕菩薩品
+  type: mulu
+  level: 1
+hash: sha256:0bc9716ad36b84c6a9e76f4d628686a2a1b260c18a789fb8cd0762d9070abe7c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

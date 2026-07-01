@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR6d0101/T/v1
+canonical_location: https://kanripo.org/bkk/KR6d0101/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華經疏
+  identifiers:
+    krp: KR6d0101
+    cbeta: T85n2749
+    cbeta_old_id: T85n2749
+    authorityid: CA0004768
+    json_key: T2749
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2749.xml
+    old_id: T85n2749
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0101_000-T.yaml, hash: 'sha256:e09df4b37a585cf6c790fdb01e1ac3be1235e5ce73ccc65a9a5a461392916d93'}
+  - {seq: 1, filename: KR6d0101_001-T.yaml, hash: 'sha256:319b7eed6ce158ed7ca839812129b2a89f0860a0ac2001f4c84d70cedf1ddf20'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0101_000-T.markers.yaml, hash: 'sha256:176d4d3c4e6928f0f78a069f17e80fc12e85df4fcd349cc768a93febbdcae2a8'}
+  - {seq: 1, role: markers, filename: assets/KR6d0101_001-T.markers.yaml, hash: 'sha256:849551e6da288dbf7f9d0fa82159e94ba8dd6bb0a1792d2272bf36fb8653141b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12847
+  label: 法華經疏
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 1-16 （缺）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-2
+    span:
+    - body
+    - 2608
+    - 2608
+  label: 17 分別功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-3
+    span:
+    - body
+    - 5126
+    - 5126
+  label: 18 隨喜功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-4
+    span:
+    - body
+    - 8564
+    - 8564
+  label: 19 法師功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0101_T_001-mulu-5
+    span:
+    - body
+    - 12116
+    - 12116
+  label: 20 常不輕菩薩品
+  type: mulu
+  level: 1
+hash: sha256:958fd3111808726854b0cd45189a3fc239a43c4f0461931a3bb6c50e61829533

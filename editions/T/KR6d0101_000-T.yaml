@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0101/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華經疏
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2749.xml
+    old_id: T85n2749
+hash: sha256:e09df4b37a585cf6c790fdb01e1ac3be1235e5ce73ccc65a9a5a461392916d93
