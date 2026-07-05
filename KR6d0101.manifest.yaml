@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0101_000.yaml, hash: 'sha256:e09df4b37a585cf6c790fdb01e1ac3be1235e5ce73ccc65a9a5a461392916d93'}
-  - {seq: 1, filename: KR6d0101_001.yaml, hash: 'sha256:ad4c3ae74e07815f0a29511d0077b05fb1c657728be02b16157ef1893bc9159a'}
+  - {seq: 1, filename: KR6d0101_001.yaml, hash: 'sha256:319b7eed6ce158ed7ca839812129b2a89f0860a0ac2001f4c84d70cedf1ddf20'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0101_001.markers.yaml, hash: 'sha256:0105d1d3a4066d111051b0946b6e0b8640085413c34868dd1666bbcae14bb57b'}
+  - {seq: 0, role: markers, filename: assets/KR6d0101_000.markers.yaml, hash: 'sha256:dc10a4d925e137e8d0cc5f021f265a92ee0efcc5d4618e66fe038b261bef70a1'}
+  - {seq: 1, role: markers, filename: assets/KR6d0101_001.markers.yaml, hash: 'sha256:43f23ef2ce0061211c8ffbe83842f8066918d6c27d1096422ed47024695d555e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -86,7 +87,4 @@ table_of_contents:
   label: 20 常不輕菩薩品
   type: mulu
   level: 1
-hash: sha256:0bc9716ad36b84c6a9e76f4d628686a2a1b260c18a789fb8cd0762d9070abe7c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:dafa191a8106e407584febe43080bf1fe38a9e977d4cbf5d9ce298d2f32c3e14
