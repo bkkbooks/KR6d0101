@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0101/v1
 canonical_location: https://kanripo.org/bkk/KR6d0101/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 法華經疏
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0101_000.yaml, hash: 'sha256:e09df4b37a585cf6c790fdb01e1ac3be1235e5ce73ccc65a9a5a461392916d93'}
-  - {seq: 1, filename: KR6d0101_001.yaml, hash: 'sha256:319b7eed6ce158ed7ca839812129b2a89f0860a0ac2001f4c84d70cedf1ddf20'}
+  - {seq: 1, filename: KR6d0101_001.yaml, hash: 'sha256:3d1e90da0395306dbeda5be433beee3ddb93e2d9d6b6018792ffe2f7652fe517'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0101_000.markers.yaml, hash: 'sha256:dc10a4d925e137e8d0cc5f021f265a92ee0efcc5d4618e66fe038b261bef70a1'}
-  - {seq: 1, role: markers, filename: assets/KR6d0101_001.markers.yaml, hash: 'sha256:43f23ef2ce0061211c8ffbe83842f8066918d6c27d1096422ed47024695d555e'}
+  - {seq: 1, role: markers, filename: assets/KR6d0101_001.markers.yaml, hash: 'sha256:a79c8cda4c6dfd7aad64ee32e55331100bd64208a8e7f59178811b48e22dc5de'}
 table_of_contents:
 - ref:
     seq: 1
@@ -87,4 +87,7 @@ table_of_contents:
   label: 20 常不輕菩薩品
   type: mulu
   level: 1
-hash: sha256:dafa191a8106e407584febe43080bf1fe38a9e977d4cbf5d9ce298d2f32c3e14
+hash: sha256:04e1ecb76a562d844f5886db6e4cb9cbcb4526d10590b7fa1d9620c4baf537e9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
